@@ -2,10 +2,11 @@
 * N/A
 
 ### Other Planned Features:
-* A "pronunciation fix" option that will allow user to set a list of words with custom phonetic pronunciations that will be fed to the the TTS service
+* Support for ElevenLabs
 
 ### Features Maybe Eventually:
 * Support for Amazon Polly
 
 ### Looking Into It
-* Find a way to do 'forced alignment' of a good transcript with the video to get word-level timestamps, which should make it easier to start and stop speech clips at more natural breakpoints.
+* Find a way to do 'forced alignment' of a good transcript with the video to get word-level timestamps, which should make it easier to start and stop speech clips at more natural breakpoints. And also not necessarily require pre-made subtitle files
+* It seems Azure and Google Translate may be able to provide "[Word Alignment](https://learn.microsoft.com/en-us/azure/ai-services/translator/word-alignment)" information, which could be used to provide better translations. Because you could translate the whole transcript at once instead of individual fragments which may cut off and cause incorrect translations. Then you could use the 'word indexes' to match up where the translated words should go based on where the pre-translated words are.
