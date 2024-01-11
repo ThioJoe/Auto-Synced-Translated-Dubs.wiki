@@ -2,7 +2,7 @@
 * N/A
 
 ### Other Planned Features:
-* Support for ElevenLabs
+* Azure Translator support
 
 ### Features Maybe Eventually:
 * Support for Amazon Polly
